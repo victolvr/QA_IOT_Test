@@ -1,0 +1,16 @@
+2025-11-26 21:35:43,579 | INFO | === Test Execution Started ===
+2025-11-26 21:35:43,601 | INFO | Test: GET last feed
+2025-11-26 21:35:43,601 | INFO | GET → https://api.thingspeak.com/channels/3096127/feeds/last.json | params=None
+2025-11-26 21:35:44,073 | INFO | Response ← 200 | 101 bytes
+2025-11-26 21:35:44,083 | INFO | Test: GET feeds with limit=5
+2025-11-26 21:35:44,083 | INFO | GET → https://api.thingspeak.com/channels/3096127/feeds.json | params={'results': 5}
+2025-11-26 21:35:44,555 | INFO | Response ← 200 | 848 bytes
+2025-11-26 21:35:44,562 | INFO | Test: GET field 1
+2025-11-26 21:35:44,562 | INFO | GET → https://api.thingspeak.com/channels/3096127/fields/1.json | params=None
+2025-11-26 21:35:45,023 | INFO | Response ← 200 | 7336 bytes
+2025-11-26 21:35:45,032 | INFO | Test: GET channel info
+2025-11-26 21:35:45,032 | INFO | GET → https://api.thingspeak.com/channels/3096127.json | params=None
+2025-11-26 21:35:45,497 | INFO | Response ← 200 | 300 bytes
+2025-11-26 21:35:45,503 | INFO | Test: GET feeds with invalid limit
+2025-11-26 21:35:45,504 | INFO | GET → https://api.thingspeak.com/channels/3096127/feeds.json | params={'results': 'invalid'}
+2025-11-26 21:35:45,960 | INFO | Response ← 200 | 339 bytes
